@@ -1,0 +1,12 @@
+{
+  "name": "projeto-tarefa-ebac",
+  "version": "1.0.0",
+  "description": "Projeto de tarefas utilizando TDD e BDD",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
